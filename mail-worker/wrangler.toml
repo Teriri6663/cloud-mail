@@ -19,6 +19,9 @@ id = "f4139edeebcc47b882eabff8bc1911e0"
 [[send_email]]
 name = "forward"
 
+[[send_email]]
+name = "email"
+
 [ai]
 binding = "ai"
 
