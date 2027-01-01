@@ -31,13 +31,5 @@ run_worker_first = [ "/api/*", "/oss/*", "/static/*", "/attachments/*", "/proxy"
 [triggers]
 crons = ["*/30 * * * *"]
 
-[[durable_objects.bindings]]
-name = "ws"
-class_name = "WsServer"
-
-[[migrations]]
-tag = "v1"
-new_sqlite_classes = ["WsServer"]
-
 [build]
 command = "pnpm --prefix ../mail-vue install && pnpm --prefix ../mail-vue run build"
